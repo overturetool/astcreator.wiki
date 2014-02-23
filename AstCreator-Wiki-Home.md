@@ -1,1 +1,0 @@
-See the [[Release Procedure]] about how to make a new release.
