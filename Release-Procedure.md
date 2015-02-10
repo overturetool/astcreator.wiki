@@ -6,7 +6,7 @@
 
 ## Releasing to Maven Central
 
-First, the procedure at https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide is the primary source.  An actual release comes down to:
+First, check the Overture release process guide at <https://github.com/overturetool/overture/wiki/Release-Process> for links to the Sonatype guides and ensure you're setup with respect to that.  An actual release comes down to:
 
 ~~~
 mvn release:clean
