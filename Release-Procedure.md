@@ -13,3 +13,5 @@ mvn release:clean
 mvn release:prepare
 mvn release:perform
 ~~~
+
+And following a successful run of those steps, you much log into <http://oss.sonatype.org/> and close then release the staging repository that will have been created.
